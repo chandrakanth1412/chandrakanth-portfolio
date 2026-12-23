@@ -22,7 +22,7 @@ The script copies the page and its referenced assets into `dist/` for static hos
 
 ## Privacy and hosting
 
-This source repository is private. GitHub Pages is not enabled because Pages sites are publicly reachable; the site can be published there after the owner approves a public release. The Vercel deployment remains access-protected for private review.
+This source repository is public. The portfolio source code and its included assets are available to view on GitHub. Website hosting and deployment access settings are managed separately from repository visibility.
 
 ## Project notes
 
